@@ -1,0 +1,100 @@
+/* --- ESTILOS GENERALES DE LA PÁGINA --- */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Tipografía limpia */
+  background-color: #f4f6f9; /* Fondo gris claro suave para no cansar la vista */
+  color: #333333;             /* Color de texto principal en gris oscuro */
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;        /* Centra todo el contenido verticalmente en la pantalla */
+}
+
+/* --- TÍTULO PRINCIPAL --- */
+h1 {
+  color: #1e293b;             /* Azul oscuro elegante */
+  text-align: center;
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  border-bottom: 3px solid #3b82f6; /* Línea decorativa azul debajo del título */
+  padding-bottom: 10px;
+}
+
+/* --- ESTILO BASE PARA LOS TRES DIVS (TARJETAS) --- */
+.div1, .div2, .div3 {
+  background-color: #ffffff;  /* Fondo blanco para contrastar con la página */
+  width: 100%;
+  max-width: 450px;           /* Limita el ancho para que no se extienda de más */
+  margin-bottom: 20px;        /* Separa las tarjetas entre sí */
+  padding: 20px 25px;         /* Espacio interno entre el texto y el borde */
+  border-radius: 12px;        /* Bordes redondeados modernos */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08); /* Sombra suave para dar relieve */
+  border-left: 6px solid #3b82f6;            /* Borde lateral de color */
+  transition: transform 0.2s ease, box-shadow 0.2s ease; /* Transición para efecto hover */
+}
+
+/* Efecto al pasar el mouse sobre cualquier contenedor */
+.div1:hover, .div2:hover, .div3:hover {
+  transform: translateY(-4px); /* Eleva levemente la tarjeta */
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12); /* Aumenta la sombra */
+}
+
+/* --- VARIACIÓN DE COLORES DE BORDE --- */
+.div1 { border-left-color: #3b82f6; } /* Azul */
+.div2 { border-left-color: #10b981; } /* Verde */
+.div3 { border-left-color: #8b5cf6; } /* Púrpura */
+
+/* --- SUBTÍTULOS DENTRO DE LOS DIVS --- */
+h5 {
+  margin: 0 0 12px 0;
+  font-size: 1.1rem;
+  color: #0f172a;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;      /* Espaciado de letras para un toque limpio */
+}
+
+/* --- TEXTO DENTRO DE LOS DIVS --- */
+p {
+  margin: 0;
+  line-height: 1.6;          /* Mejor espacio entre líneas para lectura */
+  color: #475569;
+}
+
+/* --- ESTILO PARA EL INPUT (CONTENEDOR 2) --- */
+input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;    /* Evita que el input se salga del borde */
+  padding: 10px 14px;
+  margin-top: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+input[type="text"]:focus {
+  border-color: #10b981;     /* Cambia a verde al hacer clic para escribir */
+  box-shadow: 0 0 0 3px rgba(16, 185, 129, 0.15);
+}
+
+/* --- ESTILO PARA EL BOTÓN (CONTENEDOR 3) --- */
+button[type="submit"] {
+  background-color: #8b5cf6; /* Fondo púrpura */
+  color: #ffffff;            /* Texto blanco */
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  font-size: 0.95rem;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;           /* Muestra el icono de la mano al pasar encima */
+  transition: background-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+  background-color: #7c3aed; /* Oscurece un poco al pasar el cursor */
+}
+body{
+background-color: #d0d1f1 ;
+}
