@@ -1,3 +1,8 @@
+<?php
+include 'conexion.php';
+?>
+
+
 <!DOCTYPE html>
 <html lang="es">
     <head>
@@ -6,7 +11,7 @@
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <link href="diseño.css" rel="stylesheet">
     </head>
-    <body>
+    <body>""
     <h1>MI PRIMERA CONEXION A BASE DE DATOS</h1>
     <div class="div1">
         <h5>CONTENEDOR DIV 1</h5>
@@ -31,5 +36,6 @@
             <br>
             <button type="submit" name="Enviar">Enviar</button>
     </div>
+    <p>Haz clic aqui <a href="producto.php"> Ir a la gestion de productos </a></p>
     </body>
 </html>
